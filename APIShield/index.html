@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APIShield | API Security Analysis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <h2>🛡️ APIShield</h2>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#testing">API Testing</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <p>CYBERSECURITY PROJECT | FUTURE_CS_03</p>
+
+        <h1>Secure Your APIs.<br>Protect Your Data.</h1>
+
+        <p>
+            Explore API security testing, identify potential risks
+            and understand security assessment results through
+            a structured analysis dashboard.
+        </p>
+
+        <a href="#testing" class="btn">Explore Dashboard</a>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <h2>Security Analysis Features</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>🔐 Authentication</h3>
+                <p>Understand API authentication mechanisms and access controls.</p>
+            </div>
+
+            <div class="card">
+                <h3>🛡️ Authorization</h3>
+                <p>Explore how APIs manage permissions and resource access.</p>
+            </div>
+
+            <div class="card">
+                <h3>📊 Risk Analysis</h3>
+                <p>Review API security observations and potential risks.</p>
+            </div>
+
+            <div class="card">
+                <h3>📄 Security Reports</h3>
+                <p>Organize testing results and document security findings.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- API Testing Section -->
+    <section class="api-testing" id="testing">
+        <h2>API Testing Console</h2>
+
+        <p>Test a sample API endpoint and view its response.</p>
+
+        <div class="api-box">
+            <label for="apiUrl">API Endpoint</label>
+
+            <input
+                type="text"
+                id="apiUrl"
+                value="https://jsonplaceholder.typicode.com/posts/1"
+            >
+
+            <button id="testApiBtn" type="button">
+                Send GET Request
+            </button>
+
+            <div id="apiResult" class="api-result">
+                <p>Waiting for API request...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About This Project</h2>
+
+        <p>
+            APIShield is an educational API security analysis project
+            developed to explore common API security areas using
+            Postman and JSONPlaceholder.
+        </p>
+
+        <p>
+            Testing observations are documented without claiming
+            unverified vulnerabilities.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>APIShield | FUTURE_CS_03 | Cybersecurity Project</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
